@@ -1,0 +1,5 @@
+:root{--bg:#fbfdf7;--ink:#16301c;--soft:#5b7060;--line:#dbe6d6;--fill:#edf4e8;--bad:#b3261e;--r:16px;--font:"Alegreya Sans";--brand:700 30px/1 "Alegreya";--stage:#8cc7f2;--over:#0d2438;--accent:#2e8b45;--onaccent:#fff;--low:84px}
+body{font-size:17px}.btn.main{background:var(--accent);color:#fff}@media(hover:hover){.btn.main:hover{background:#24753a}}
+.tabs button{font-size:14px;font-weight:700}.chips button,.rng,.sw,.pick{font-size:16.500px;font-weight:700}.deck button{font-size:15.500px;font-weight:700}
+.hint{position:absolute;z-index:3;left:50%;bottom:calc(var(--low) + 34px);transform:translate(-50%,10px);padding:11px 20px;border-radius:24px;background:#fff;color:#16301c;font-weight:700;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .4s,transform .4s;box-shadow:0 6px 24px #0003}.hint.on{opacity:1;transform:translate(-50%,0)}
+.top{transition:opacity .4s,color 1s}canvas{cursor:pointer}

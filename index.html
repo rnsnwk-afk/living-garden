@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сад — растёт от касания</title>
+<meta name="claude:search" content="Живой сад в браузере: деревья и цветы растут от касания, качаются на ветру, меняются времена года и время суток. Семь деревьев и шесть цветов, снег, листопад, светлячки и бабочки. Сад сохраняется сам, из него можно сделать обои 4K и видео.">
+<meta name="description" content="Коснитесь земли, и вырастет дерево. Сад живёт сам: весной цветёт, осенью желтеет, зимой засыпает под снегом.">
+<meta property="og:title" content="Сад — растёт от касания">
+<meta property="og:description" content="Коснитесь земли, и вырастет дерево. Сад живёт сам: весной цветёт, осенью желтеет, зимой засыпает под снегом.">
+<meta name="theme-color" content="#8cc7f2">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main class="view">
+<canvas aria-label="Сад. Касание сажает выбранное растение"></canvas>
+<header class="top"><h1>Сад</h1>
+<button type="button" class="ib" id="undo" data-icon="undo" aria-label="Убрать последнее" disabled></button>
+<button type="button" class="ib" id="dice" data-icon="dice" aria-label="Посадить несколько"></button>
+<button type="button" class="ib" id="full" data-icon="eye" aria-label="Спрятать кнопки"></button></header>
+<p class="hint">Коснитесь земли, чтобы посадить</p>
+</main>
+<aside class="panel" aria-label="Настройки"></aside>
+<script type="module" src="app.js"></script>
+</body>
+</html>

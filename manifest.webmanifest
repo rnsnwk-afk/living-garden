@@ -1,0 +1,18 @@
+{
+  "name": "Сад — растёт от касания",
+  "short_name": "Сад",
+  "description": "Коснитесь земли, и вырастет дерево. Сад живёт сам: весной цветёт, осенью желтеет, зимой засыпает под снегом.",
+  "lang": "ru",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#8cc7f2",
+  "theme_color": "#8cc7f2",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
